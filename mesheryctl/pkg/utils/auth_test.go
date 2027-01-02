@@ -1483,7 +1483,7 @@ func TestAddAuthDetailsFileErrors(t *testing.T) {
 	}{
 		{
 			name:         "missing auth file maps to unauthenticated",
-			path:         filepath.Join(tmpDir, "auth.json"), // never created
+			path:         filepath.Join(tmpDir, "auth.json"), // never created for new users
 			expectedCode: ErrUnauthenticatedCode,
 		},
 		{
